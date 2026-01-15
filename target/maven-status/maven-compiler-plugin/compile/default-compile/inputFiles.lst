@@ -1,0 +1,10 @@
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/ReservasApplication.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/aplicacion/RegistrarReserva.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/dominio/PuertoReservas.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/dominio/Reserva.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/infraestructura/config/BeanConfiguration.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/infraestructura/entrada/rest/GlobalExceptionHandler.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/infraestructura/entrada/rest/ReservaRestController.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/infraestructura/salida/jpa/ReservaEntity.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/infraestructura/salida/jpa/ReservaJpaAdapter.java
+/home/p01lnx6469/JuanPa/PruebaHexagonal/src/main/java/com/example/reservas/infraestructura/salida/jpa/ReservaJpaRepository.java

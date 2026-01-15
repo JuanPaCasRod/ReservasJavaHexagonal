@@ -1,0 +1,10 @@
+com/example/reservas/infraestructura/entrada/rest/ReservaRestController$ReservaRequest.class
+com/example/reservas/infraestructura/entrada/rest/ReservaRestController.class
+com/example/reservas/infraestructura/salida/jpa/ReservaJpaAdapter.class
+com/example/reservas/aplicacion/RegistrarReserva.class
+com/example/reservas/infraestructura/salida/jpa/ReservaEntity.class
+com/example/reservas/dominio/Reserva.class
+com/example/reservas/ReservasApplication.class
+com/example/reservas/infraestructura/config/BeanConfiguration.class
+com/example/reservas/dominio/PuertoReservas.class
+com/example/reservas/infraestructura/salida/jpa/ReservaJpaRepository.class
